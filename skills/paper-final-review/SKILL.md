@@ -19,7 +19,7 @@ Conduct a thorough, read-only pre-submission audit of a computer science manuscr
 
 Before dispatching lenses, inspect the workspace once and build a compact manifest to pass to every subagent:
 
-1. **Active files:** Resolve the entry point (e.g., `main.tex`, live `\input`/`\include` files in reading order—ignoring `%`-commented lines, `\iffalse...\fi`/`\begin{comment}` blocks, and unused drafts—and macro files like `macros.tex`/`numbers.tex` that define numeric `\newcommand`s), `.bib` files, existing build logs (`.log`/`.blg`), compiled `.pdf`, figure assets, and any supplementary/checklist files. Note whether the submission package is PDF-only or includes source archives.
+1. **Active files:** Resolve the entry point (e.g., `main.tex`, live `\input`/`\include` files in reading order—ignoring `%`-commented lines, `\iffalse...\fi`/`\begin{comment}` blocks, and unused drafts—and macro files like `macros.tex`/`numbers.tex` that define numeric `\newcommand`s), `.bib` files, existing build logs (`.log`/`.blg`), compiled `.pdf`, figure assets, any supplementary/checklist files, and (at `revision` stage) reviewer comments, response letters, and diffs. Note whether the submission package is PDF-only or includes source archives.
 2. **Submission context** (infer from template/files, or ask briefly if ambiguous):
    - **Venue type:** CS Conference (`references/conference.md`) or CS Journal (`references/journal.md`).
    - **Submission stage:** Initial submission, revision (with response letter/diff), or camera-ready.
@@ -51,7 +51,7 @@ Owns macro-architecture, pacing, and narrative promises:
 - **Title & framing:** Overbroad/clickbait title exceeding what the paper proves, or undefined niche acronyms in the title.
 - **Section proportions (contextual, not rigid):** Flag sections whose length obscures the contribution or displaces needed evidence (e.g., overgrown Related Work/Background, rushed Method, bloated setup boilerplate squeezing analysis, token Limitations).
 - **Ordering & structural hygiene:** Concepts used before defined, buried main contribution, lone subsections (`3.1` with no `3.2`), stacked headings with no bridging prose, or poor subsection ordering.
-- **Promise tracking & progression:** Verify every listed contribution or RQ in §1 is delivered in Method/Evaluation/Proofs; flag verbatim repetition across Abstract, Intro, and Conclusion; flag new unsupported claims introduced in the Conclusion.
+- **Promise tracking & progression:** Verify every listed contribution or RQ in §1 is delivered in Method/Evaluation/Proofs; flag verbatim repetition across Abstract, Intro, and Conclusion, and the same claim or rationale restated across body sections without adding information; flag new unsupported claims introduced in the Conclusion.
 
 ### Lens 2: Writing Conventions, Density & Copyediting
 Owns prose conventions, rhetorical tone, and copyediting (not factual verification):
@@ -62,6 +62,8 @@ Owns prose conventions, rhetorical tone, and copyediting (not factual verificati
 - **Tone & AI-slop density:** Unsupported hype superlatives ("revolutionary", "first ever", "dramatically"), self-weakening hedges, throat-clearing openings ("In recent years..."), and repetitive AI-filler *patterns* (do not nitpick single ordinary words like "novel" or "moreover").
 - **Related Work & citation prose:** Laundry-list summaries ("A did X. B did Y.") lacking taxonomy or contrast to this paper; unexplained citation dumps (`[1–8]`); citations used as nouns (`[12] shows`); inconsistent `\cite`/`\citet`/`\citep` usage.
 - **Copyediting & consistency:** Typos, grammar, mixed US/UK spelling, hyphenation drift (`fine-tune`/`finetune`), multiple names for the same concept, undefined or multiply-defined acronyms, erratic tense switching.
+- **Reader perspective & reviewer-facing prose:** Scope to the manuscript (not the response letter) and read the manuscript before consulting any reviews. At any stage, flag passages that read as replies to an unstated objection (e.g., defending a choice against an unintroduced alternative, revision traces that interrupt the argument, or clusters of defensive phrasing that assume missing context). Test: would a reader who never saw the reviews know why this appears here? Suggest reframing as motivation, method, result, or limitation while preserving required substance, limitations, and reproducibility details.
+- **Archival register & sentence density:** Unexplained implementation shorthand (CLI flags, config keys, code identifiers, internal run labels) and overlong sentences stacking modifiers, nested asides, or numbers that obscure the main point. Keep technical details needed to understand or reproduce the work.
 
 ### Lens 3: Factual, Mathematical & Claim-Evidence Rigor
 Owns truthfulness, numerical accuracy, math/proof rigor, and subfield methodology:
@@ -72,7 +74,7 @@ Owns truthfulness, numerical accuracy, math/proof rigor, and subfield methodolog
 
 ### Lens 4: Figures, Tables & Visual Presentation
 Owns visual legibility, captions, and float design (inspect compiled `.pdf` and image files when available; never guess visual legibility from `.tex` alone):
-- **Self-contained captions:** Can a skimming reviewer understand what is shown and the takeaway from the figure/table + caption alone?
+- **Self-contained, concise captions:** Can a skimming reviewer understand what is shown and the takeaway from the figure/table + caption alone? Flag missing context, captions that argue for a design or formatting choice instead of describing what is shown, or repetition beyond what readers need to interpret the figure or table.
 - **Float placement & references:** Unreferenced or out-of-order figures/tables, floats placed far from their discussion, venue-appropriate caption placement (typically above tables, below figures).
 - **Table & chart design:** Missing units or direction arrows (`↑`/`↓`), inconsistent decimal places, `\resizebox`-crushed tables, truncated axes, tiny figure fonts relative to body text, blurry raster graphics where vector belongs, overcrowded plots, or color-only encodings failing grayscale/colorblind viewing.
 - **Visual-prose alignment:** Method names, legend labels, colors, or qualitative trends diverging between figures/tables and body text.

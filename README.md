@@ -8,10 +8,10 @@ When you ask an AI agent to "review my paper," it usually fixates on one or two 
 
 ## What It Checks
 
-1. **Structure, Proportion & Organization** — Title scope, contextual section-length balance, subsection ordering, lone/stacked headings, contribution-to-evidence promise tracking, and redundancy across Abstract/Intro/Conclusion.
-2. **Writing Conventions, Density & Copyediting** — Number-dumping in conceptual sections (Abstract/Intro/Conclusion) vs. vague hand-waving in Results, `%` vs. percentage points, `"significant(ly)"` without a statistical test, AI-slop patterns, Related Work laundry lists, and copyediting/terminology consistency.
+1. **Structure, Proportion & Organization** — Title scope, contextual section-length balance, subsection ordering, lone/stacked headings, contribution-to-evidence promise tracking, and repeated claims or rationales across sections.
+2. **Writing Conventions, Density & Copyediting** — Number-dumping in conceptual sections (Abstract/Intro/Conclusion) vs. vague hand-waving in Results, `%` vs. percentage points, `"significant(ly)"` without a statistical test, AI-slop patterns, reviewer-facing prose ("answering an invisible reviewer"), unexplained implementation shorthand and overlong stacked sentences, Related Work laundry lists, and copyediting/terminology consistency.
 3. **Factual, Mathematical & Claim-Evidence Rigor** — Cross-table/prose/abstract number accuracy, bolded-best verification, claim-to-evidence alignment, math/notation/proof hygiene, and CS subfield rigor.
-4. **Figures, Tables & Visual Presentation** — Visual inspection of compiled PDF/images (when available) for self-contained captions, float placement, table/chart legibility, truncated axes, and visual-prose alignment.
+4. **Figures, Tables & Visual Presentation** — Visual inspection of compiled PDF/images (when available) for self-contained, concise (non-defensive) captions, float placement, table/chart legibility, truncated axes, and visual-prose alignment.
 5. **Final Polish & Submission Mechanics** — Build-log inspection (`.log`/`.blg`), leftover `TODO`/`???`, stage-appropriate anonymity or camera-ready checks (including PDF metadata and template mode), desk-reject compliance, and LaTeX/BibTeX hygiene.
 
 ## Modular References
